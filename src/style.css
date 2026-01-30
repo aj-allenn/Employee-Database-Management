@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 4px 5px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header button{
+    padding: 15px 10px;
+    border-radius: 20px;
+    border:none;
+    background-color: rgb(196, 192, 192);
+}
+
+.employee{
+    display: flex;
+
+}
+.employee > div{
+    height: 400px;
+    overflow-y: scroll;
+    border: 1px solid 
+}
+.empnames{
+    width: 30%;
+}
+.empname_one{
+    width:70%;
+}
+.empnames,.empname_one{
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.emptitle,
+.emptitle_one{
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 4px;
+    border-bottom: 1px slid black;
+}
